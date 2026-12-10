@@ -13,7 +13,7 @@
 环境：Python 3.10+（本机 3.13 已验证）。仓库里已经带了构建好的 `frontend/dist`，**不需要装 Node**。
 
 ```powershell
-git clone <仓库地址> xiaoxiaozhi
+git clone https://github.com/ZTX-creat/xiaoxiaozhi.git xiaoxiaozhi
 cd xiaoxiaozhi\backend
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
